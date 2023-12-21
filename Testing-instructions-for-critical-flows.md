@@ -121,7 +121,7 @@ Local avatars should be rated like Gravatar.
 
 ---
 
-Verify lower privilege users can upload avatar
+### Verify lower privilege users can upload avatar
 
 All user(subscribers, contributors, etc..) can upload local avatar.
 
