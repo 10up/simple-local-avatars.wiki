@@ -1,1 +1,3 @@
-Welcome to the simple-local-avatars wiki!
+| User Type | Flow Area| Flow Name | Testing Instruction                                                                                     | Status |
+|-----------|---------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
+| Merchant  | Installation  | Can activate the plugin without any error | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#can-activate-the-plugin-without-any-error) | ✅ |
