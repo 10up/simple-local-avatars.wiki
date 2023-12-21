@@ -183,7 +183,7 @@ Verify the Local Avatar is supported in all tablet browsers
 
 **Description**
 
-All tablet browsers should support Local Avatar.
+### All tablet browsers should support Local Avatar.
 
 **Test steps**
 
