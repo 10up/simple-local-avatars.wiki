@@ -8,3 +8,192 @@
 **Expected Result:**
 
 The plugin should be installed and activated without any error or trouble.
+
+---
+
+### Upload avatar section
+
+Verify the Upload avatar section should be visible in the Profile
+
+1. Login with the admin test site
+2. Go to Profile: Users > Profiles
+3. Avatar section will be visible
+
+**Expected result**
+
+The Avatar section should be visible with an appropriate design.
+
+---
+
+### User can upload avatar from media library
+
+Verify that the user can upload an avatar from the WordPress media library.
+
+**Test steps**
+1. Login with the admin test site
+1. Go to Profile: Users > Profiles.
+1. From the Upload Avatar section, click Choose from Media Library.
+1. Select an image from the media library.
+1. Click on Set as avatar.
+1. Select the rating.
+1. Click on Updated Profile
+
+**Expected result**
+
+Once the image has been successfully uploaded, it should appear in the profile section on the right side top corner.
+
+---
+
+### User can upload avatar from local storage
+
+**Description**
+
+Verify that the user can upload an avatar from the local storage
+
+**Test steps**
+
+1. Login with the admin test site
+1. Go to Profile: Users > Profiles.
+1. From the Upload Avatar section, click Choose from Media Library.
+1. Select an image from the Upload files.
+1. Click on Set as avatar.
+1. Select the rating.
+1. Click on Updated Profile
+
+**Expected result**
+
+Once the image has been successfully uploaded, it should appear in the profile section on the right side top corner.
+
+---
+
+### Delete local avatar
+
+Verify that the user can delete their local avatars.
+
+**Test steps**
+
+1. Login with the admin test site
+1. Go to Profile: Users > Profiles.
+1. From the Upload Avatar section, click Delete local avatar
+
+**Expected result**
+
+1. The user should be able to delete their local avatars.
+1. When a Gravatar is not set, the local avatar is used instead
+
+---
+
+### Avatar is inappropriate
+
+Verify If the local avatar is inappropriate for this site, Gravatar will be attempted.
+
+**Test steps**
+
+1. Login with the admin test site
+1. Go to Profile: Users > Profiles.
+1. From the Upload Avatar section, click Choose from Media Library.
+1. Select an image from the media library.
+1. Click on Set as avatar.
+1. Select the rating.
+1. Click on Updated Profile
+
+**Expected result**
+
+There will be a Gravatar image displayed.
+
+---
+
+### Rating of local avatars
+
+Verify the rating of local avatars, just like Gravatar
+
+**Test steps**
+
+1. Login with the admin test site
+1. Go to Profile: Users > Profiles.
+1. From the Upload Avatar section, select the rating.
+
+**Expected result**
+
+Local avatars should be rated like Gravatar.
+
+---
+
+Verify lower privilege users can upload avatar
+
+All user(subscribers, contributors, etc..) can upload local avatar.
+
+**Test steps**
+
+1. Login with the admin test site with subscribers or contributors user role.
+1. Go to Profile: Users > Profiles.
+1. From the Upload Avatar section, click Choose from Media Library.
+1. Select an image from the media library.
+1. Click on Set as avatar.
+1. Select the rating.
+1. Click on Updated Profile
+
+**Expected result**
+
+Once the image has been successfully uploaded, it should appear in the profile section on the right side top corner.
+
+---
+
+Verify the Local Avatar supported desktop browsers
+
+**Description**
+
+All desktop browsers should support Local Avatar.
+
+**Test steps**
+
+1. Upload the image via the Local Avatar section in Google Chrome
+1. Repeat in Edge
+1. Repeat in FireFox
+1. Repeat in Safari
+
+**Expected result**
+
+You should be able to upload the image without any problems.
+
+---
+
+### Verify the Local Avatar supported mobile browsers
+
+**Description**
+
+All mobile browsers should support local avatars.
+
+**Test steps**
+
+1. Use the Local Avatar section in Google Chrome (mobile iOS) to upload the image
+1. Repeat in Safari (mobile iOS)
+1. Repeat in Google Chrome (mobile Android)
+
+**Expected result**
+
+You should be able to upload the image without any problems.
+
+---
+
+Verify the Local Avatar is supported in all tablet browsers
+
+
+**Description**
+
+All tablet browsers should support Local Avatar.
+
+**Test steps**
+
+1. Upload the image via the Local Avatar section within Google Chrome (iPAD,iOS)
+1. Repeat in Google Chrome, (Tablet ,Android)
+1. Repeat in Edge
+1. Repeat in FireFox
+1. Repeat in Safari (iPAD,iOS)
+
+**Expected result**
+
+You should be able to upload the image without any problems.
+
+
+
