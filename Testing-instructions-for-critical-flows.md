@@ -15,6 +15,8 @@ The plugin should be installed and activated without any error or trouble.
 
 Verify the Upload avatar section should be visible in the Profile
 
+**Test Steps**
+
 1. Login with the admin test site
 2. Go to Profile: Users > Profiles
 3. Avatar section will be visible
