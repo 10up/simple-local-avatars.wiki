@@ -141,7 +141,7 @@ Once the image has been successfully uploaded, it should appear in the profile s
 
 ---
 
-Verify the Local Avatar supported desktop browsers
+### Verify the Local Avatar supported desktop browsers
 
 **Description**
 
