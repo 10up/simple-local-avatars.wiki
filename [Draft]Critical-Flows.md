@@ -6,7 +6,6 @@
 | Merchant  | Installation  | User can upload avatar from local storage | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#user-can-upload-avatar-from-local-storage) | |
 | Merchant  | Installation  | Delete local avatar | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#delete-local-avatar) | |
 | Merchant  | Installation  | Avatar is inappropriate | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#avatar-is-inappropriate) | |
-| Merchant  | Installation  | Avatar is inappropriate | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#avatar-is-inappropriate) | |
 | Merchant  | Installation  | Rating of local avatars | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#rating-of-local-avatars) | |
 | Merchant  | Installation  | Rating of local avatars | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#rating-of-local-avatars) | |
 | Merchant  | Installation  | Verify lower privilege users can upload avatar | [Refer](https://github.com/10up/simple-local-avatars/wiki/Testing-instructions-for-critical-flows#verify-lower-privilege-users-can-upload-avatar) | |
