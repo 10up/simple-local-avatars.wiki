@@ -97,6 +97,14 @@ Verify that the user can delete their local avatars.
 1. The user should be able to delete their local avatars.
 1. When a Gravatar is not set, the local avatar is used instead
 
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/simple-local-avatars/assets/67687255/bf860895-ce23-4dcf-a072-9470f39b600f)
+
+</details>
+
 ---
 
 ### Avatar is inappropriate
