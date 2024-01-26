@@ -25,6 +25,13 @@ Verify the Upload avatar section should be visible in the Profile
 
 The Avatar section should be visible with an appropriate design.
 
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/simple-local-avatars/assets/67687255/f97970f5-152b-4fd7-8c74-cdfc3de97466)
+
+</details>
+
 ---
 
 ### User can upload avatar from media library
