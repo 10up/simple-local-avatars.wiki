@@ -163,11 +163,11 @@ Once the image has been successfully uploaded, it should appear in the profile s
 
 ---
 
-### Verify the Local Avatar supported desktop browsers
+### Verify the Local Avatar supported all the browsers and devices
 
 **Description**
 
-All desktop browsers should support Local Avatar.
+All desktop browsers, and responsive devices should support Local Avatar.
 
 **Test steps**
 
@@ -175,49 +175,15 @@ All desktop browsers should support Local Avatar.
 1. Repeat in Edge
 1. Repeat in FireFox
 1. Repeat in Safari
-
-**Expected result**
-
-You should be able to upload the image without any problems.
-
----
-
-### Verify the Local Avatar supported mobile browsers
-
-**Description**
-
-All mobile browsers should support local avatars.
-
-**Test steps**
-
 1. Use the Local Avatar section in Google Chrome (mobile iOS) to upload the image
 1. Repeat in Safari (mobile iOS)
 1. Repeat in Google Chrome (mobile Android)
+1. Upload the image via the Local Avatar section within Google Chrome (iPAD,iOS)
+1. Repeat in Google Chrome, (Tablet ,Android)
 
 **Expected result**
 
 You should be able to upload the image without any problems.
 
 ---
-
-### Verify the Local Avatar is supported in all tablet browsers
-
-
-**Description**
-
-All tablet browsers should support Local Avatar.
-
-**Test steps**
-
-1. Upload the image via the Local Avatar section within Google Chrome (iPAD,iOS)
-1. Repeat in Google Chrome, (Tablet ,Android)
-1. Repeat in Edge
-1. Repeat in FireFox
-1. Repeat in Safari (iPAD,iOS)
-
-**Expected result**
-
-You should be able to upload the image without any problems.
-
-
 
