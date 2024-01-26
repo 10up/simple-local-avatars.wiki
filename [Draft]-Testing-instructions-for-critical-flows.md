@@ -90,7 +90,7 @@ Verify that the user can delete their local avatars.
 
 1. Login with the admin test site
 1. Go to Profile: Users > Profiles.
-1. From the Upload Avatar section, click Delete local avatar
+1. From the Upload Avatar section, click remove local avatar
 
 **Expected result**
 
