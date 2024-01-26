@@ -56,7 +56,7 @@ Once the image has been successfully uploaded, it should appear in the profile s
 
 ![image](https://github.com/10up/simple-local-avatars/assets/67687255/bf2ae383-9980-4102-a86d-cfeede7871a0)
 
-<details>
+</details>
 
 ---
 
