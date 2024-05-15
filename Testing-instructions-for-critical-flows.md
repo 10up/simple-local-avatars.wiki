@@ -187,3 +187,16 @@ You should be able to upload the image without any problems.
 
 ---
 
+### Check for the Avatar fallback image
+
+**Test steps**
+1. Make sure there is at least one user available on site with the email address having Gravatar set 
+2. Make sure for that user there is no avatar image is set from "Simple local avatar" to check For that go to Users > Edit user profile > Profile picture  
+3. Goto settings > Discussion > Navigate to Default Avatar > Choose a default avatar from media library
+4. Uncheck if the setting "Local Avatars Only" is checked
+
+
+**Expected result:**
+1. Make sure the Gravtar image for that use (from step-2) is should be visible 
+ 
+---
