@@ -217,13 +217,28 @@ You should be able to upload the image without any problems.
 
 ---
 
+### When “Local Avatars Only” is enabled
+
+**Test steps**
+
+1. Goto WordPress dashboard > Settings > Discussion
+2. Navigate to "Local Avatars Only", Make sure it should be checked
+3. Make sure there is at least one user available on site with the email address having Gravatar set  
+
+**Expected result:**
+
+1. When “Local Avatars Only” is enabled, the default local avatar should be used/displayed even if the user has Gravatars available.
+2. To make sure, Goto users list > the default local avatar should be displayed
+
+---
+
 ### When set, the Default Avatar from the Media Library should be displayed as an avatar
 
 **Test steps**
 
-1. Make sure there is no user available on site with the email address having Gravatar set   
+1. Make sure there is at least one user available on site with the email address having NO Gravatar set   
 1. Goto WordPress dashboard > Settings > Discussion
-2. Navigate to "Default Avatar" and select avatar
+2. Navigate to "Default Avatar" and select and click on "choose default avatar" and select image from media library
 3. Navigate to "Local Avatars Only", Make sure it should be unchecked  
 4. Save the changes
 
@@ -233,15 +248,19 @@ You should be able to upload the image without any problems.
 
 ---
 
-### When set, the “RoboHash (Generated)”
+### When set, the “RoboHash (Generated)” should be displayed as an avatar 
 
 **Test steps**
 
+1. Make sure there is at least one user available on site with the email address having NO Gravatar set   
 1. Goto WordPress dashboard > Settings > Discussion
 2. Navigate to "Default Avatar" and select any default avatar
-3. Save changes
+3. Navigate to "Local Avatars Only", Make sure it should be unchecked  
+4. Save the changes
+
 
 **Expected Result:**
+
 1. When simple local avatar is not set and Gravatar does not exist, and the “RoboHash (Generated)” is set as Default Avatar, the auto generated RoboHash avatar should be displayed.
 
 ---
