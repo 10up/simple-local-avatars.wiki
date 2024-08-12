@@ -264,5 +264,3 @@ You should be able to upload the image without any problems.
 1. When simple local avatar is not set and Gravatar does not exist, and the “RoboHash (Generated)” is set as Default Avatar, the auto generated RoboHash avatar should be displayed.
 
 ---
-
-tst
